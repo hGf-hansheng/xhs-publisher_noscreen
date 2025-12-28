@@ -1,0 +1,17 @@
+{
+  "name": "xhs-publisher",
+  "version": "1.0.0",
+  "description": "小红书自动发布系统",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "login": "node src/login.js"
+  },
+  "keywords": ["xiaohongshu", "publisher", "automation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^23.0.0"
+  }
+}

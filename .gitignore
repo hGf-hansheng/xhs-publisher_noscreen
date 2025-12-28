@@ -1,0 +1,14 @@
+# 忽略目录
+node_modules/
+data/
+.vscode/
+.idea/
+.claude/
+screenshots/
+
+# 忽略日志文件
+*.log
+
+# 忽略 vim 临时文件
+*.swp
+*.swo
